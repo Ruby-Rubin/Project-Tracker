@@ -1,0 +1,107 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f6f9;
+}
+
+.container {
+  width: 95%;
+  max-width: 1400px;
+  margin: auto;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.stats {
+  margin-bottom: 15px;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.search-box {
+  width: 250px;
+  padding: 10px;
+  margin-bottom: 20px;
+}
+
+.submit-btn {
+  background: #007bff;
+  color: white;
+  min-width: 150px;
+}
+
+input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.submit-btn {
+  background: #007bff;
+  color: white;
+}
+
+.edit-btn {
+  background: orange;
+  color: white;
+  margin-right: 5px;
+}
+
+.delete-btn {
+  background: crimson;
+  color: white;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+}
+
+th {
+  background: #007bff;
+  color: white;
+}
+
+th,
+td {
+  border: 1px solid #ddd;
+  padding: 12px;
+  text-align: center;
+}
+
+tr:nth-child(even) {
+  background: #f9f9f9;
+}
+
+.completed {
+  color: green;
+  font-weight: bold;
+}
+
+.progress {
+  color: orange;
+  font-weight: bold;
+}
+
+.planning {
+  color: dodgerblue;
+  font-weight: bold;
+}
+
+.github-link {
+  text-decoration: none;
+  color: #007bff;
+}
