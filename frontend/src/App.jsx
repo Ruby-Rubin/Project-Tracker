@@ -125,9 +125,7 @@ function App() {
     <div className="container">
 
       <h1>Mini Project Tracker</h1>
-      <h3 className="stats">
-  Total Projects: {projects.length}
-</h3>
+      
 
       <form onSubmit={handleSubmit}>
         
@@ -162,27 +160,27 @@ function App() {
           onChange={(e) => setNotes(e.target.value)}
         />
 
-        <button
-  className="submit-btn"
-  type="submit"
->
-  {
-    editingId === null
-      ? "➕ Add Project"
-      : "💾 Update Project"
-  }
-</button>
+        <div className="button-container">
+  <button className="submit-btn" type="submit">
+    {editingId === null ? "➕ Add Project" : "💾 Update Project"}
+  </button>
+</div>
 
       </form>
 
       <br />
-      <input
-  className="search-box"
-  type="text"
-  placeholder="Search Projects..."
-  value={searchTerm}
-  onChange={(e) => setSearchTerm(e.target.value)}
-/>
+      <div className="search-container">
+    <input
+        className="search-box"
+        type="text"
+        placeholder="Search Projects..."
+        value={searchTerm}
+        onChange={(e) => setSearchTerm(e.target.value)}
+    />
+</div>
+<h3 className="stats">
+    Total Projects: {projects.length}
+</h3>
 
       <table border="1" cellPadding="10">
 
@@ -212,8 +210,8 @@ function App() {
               <td>
   {project[3] === "Completed" ? (
     <span className="completed">🟢 Completed</span>
-  ) : project[3] === "In Progress" ? (
-    <span className="progress">🟡 In Progress</span>
+  ) : project[3] === "Working" ? (
+    <span className="progress">🟡 Working</span>
   ) : (
     <span className="planning">🔵 Planning</span>
   )}
